@@ -1,0 +1,726 @@
+{
+  "className": "七年级3班",
+  "school": "示例中学",
+  "subject": "信息科技",
+  "welcome": "欢迎来到 七年级3班 · 3D 智能工作台",
+  "mode": "lecture",
+  "modes": [
+    {
+      "id": "lecture",
+      "name": "讲授",
+      "icon": "📖",
+      "desc": "教师讲解，学生听讲"
+    },
+    {
+      "id": "selfstudy",
+      "name": "自习",
+      "icon": "✍️",
+      "desc": "安静自习"
+    },
+    {
+      "id": "discussion",
+      "name": "小组讨论",
+      "icon": "💬",
+      "desc": "分组交流"
+    },
+    {
+      "id": "quiz",
+      "name": "测验",
+      "icon": "📝",
+      "desc": "随堂测验"
+    },
+    {
+      "id": "free",
+      "name": "活动",
+      "icon": "🎯",
+      "desc": "自由活动"
+    }
+  ],
+  "features": [
+    {
+      "id": "rollcall",
+      "name": "随机点名",
+      "icon": "🎲"
+    },
+    {
+      "id": "attendance",
+      "name": "考勤点评",
+      "icon": "✅"
+    },
+    {
+      "id": "archive",
+      "name": "档案抽屉",
+      "icon": "🗂️"
+    },
+    {
+      "id": "score",
+      "name": "成绩分析",
+      "icon": "📊"
+    },
+    {
+      "id": "mode",
+      "name": "课堂模式",
+      "icon": "🔀"
+    },
+    {
+      "id": "seating",
+      "name": "座位表",
+      "icon": "🪑"
+    },
+    {
+      "id": "dashboard",
+      "name": "数据看板",
+      "icon": "📈"
+    }
+  ],
+  "students": [
+    {
+      "id": "01",
+      "name": "同学01",
+      "row": 1,
+      "col": 1,
+      "gender": "F",
+      "attendance": "leave",
+      "score": 78,
+      "tags": [
+        "积极发言"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "02",
+      "name": "同学02",
+      "row": 1,
+      "col": 2,
+      "gender": "M",
+      "attendance": "present",
+      "score": 58,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "03",
+      "name": "同学03",
+      "row": 1,
+      "col": 3,
+      "gender": "M",
+      "attendance": "present",
+      "score": 93,
+      "tags": [
+        "成绩优异",
+        "需多鼓励"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "04",
+      "name": "同学04",
+      "row": 1,
+      "col": 4,
+      "gender": "F",
+      "attendance": "late",
+      "score": 63,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "05",
+      "name": "同学05",
+      "row": 1,
+      "col": 5,
+      "gender": "M",
+      "attendance": "present",
+      "score": 78,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "06",
+      "name": "同学06",
+      "row": 1,
+      "col": 6,
+      "gender": "F",
+      "attendance": "present",
+      "score": 59,
+      "tags": [
+        "积极发言",
+        "乐于助人"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "07",
+      "name": "同学07",
+      "row": 1,
+      "col": 7,
+      "gender": "F",
+      "attendance": "present",
+      "score": 88,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "08",
+      "name": "同学08",
+      "row": 2,
+      "col": 1,
+      "gender": "M",
+      "attendance": "present",
+      "score": 66,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "09",
+      "name": "同学09",
+      "row": 2,
+      "col": 2,
+      "gender": "M",
+      "attendance": "present",
+      "score": 76,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "按时完成作业，字迹工整。"
+    },
+    {
+      "id": "10",
+      "name": "同学10",
+      "row": 2,
+      "col": 3,
+      "gender": "F",
+      "attendance": "present",
+      "score": 94,
+      "tags": [
+        "成绩优异"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "11",
+      "name": "同学11",
+      "row": 2,
+      "col": 4,
+      "gender": "F",
+      "attendance": "present",
+      "score": 84,
+      "tags": [
+        "积极发言",
+        "乐于助人"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "12",
+      "name": "同学12",
+      "row": 2,
+      "col": 5,
+      "gender": "M",
+      "attendance": "leave",
+      "score": 81,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "13",
+      "name": "同学13",
+      "row": 2,
+      "col": 6,
+      "gender": "F",
+      "attendance": "present",
+      "score": 89,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "14",
+      "name": "同学14",
+      "row": 2,
+      "col": 7,
+      "gender": "M",
+      "attendance": "late",
+      "score": 94,
+      "tags": [
+        "成绩优异"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "15",
+      "name": "同学15",
+      "row": 3,
+      "col": 1,
+      "gender": "M",
+      "attendance": "present",
+      "score": 63,
+      "tags": [
+        "需多鼓励"
+      ],
+      "note": "按时完成作业，字迹工整。"
+    },
+    {
+      "id": "16",
+      "name": "同学16",
+      "row": 3,
+      "col": 2,
+      "gender": "F",
+      "attendance": "present",
+      "score": 61,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "17",
+      "name": "同学17",
+      "row": 3,
+      "col": 3,
+      "gender": "M",
+      "attendance": "present",
+      "score": 75,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "18",
+      "name": "同学18",
+      "row": 3,
+      "col": 4,
+      "gender": "M",
+      "attendance": "present",
+      "score": 78,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "19",
+      "name": "同学19",
+      "row": 3,
+      "col": 5,
+      "gender": "F",
+      "attendance": "present",
+      "score": 88,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "20",
+      "name": "同学20",
+      "row": 3,
+      "col": 6,
+      "gender": "M",
+      "attendance": "present",
+      "score": 67,
+      "tags": [
+        "需多鼓励"
+      ],
+      "note": "近期进步明显，继续保持。"
+    },
+    {
+      "id": "21",
+      "name": "同学21",
+      "row": 3,
+      "col": 7,
+      "gender": "F",
+      "attendance": "present",
+      "score": 76,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "22",
+      "name": "同学22",
+      "row": 4,
+      "col": 1,
+      "gender": "F",
+      "attendance": "absent",
+      "score": 81,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "23",
+      "name": "同学23",
+      "row": 4,
+      "col": 2,
+      "gender": "M",
+      "attendance": "present",
+      "score": 91,
+      "tags": [
+        "需多鼓励"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "24",
+      "name": "同学24",
+      "row": 4,
+      "col": 3,
+      "gender": "M",
+      "attendance": "present",
+      "score": 89,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "25",
+      "name": "同学25",
+      "row": 4,
+      "col": 4,
+      "gender": "F",
+      "attendance": "present",
+      "score": 75,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "26",
+      "name": "同学26",
+      "row": 4,
+      "col": 5,
+      "gender": "F",
+      "attendance": "present",
+      "score": 75,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "27",
+      "name": "同学27",
+      "row": 4,
+      "col": 6,
+      "gender": "M",
+      "attendance": "present",
+      "score": 63,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "28",
+      "name": "同学28",
+      "row": 4,
+      "col": 7,
+      "gender": "F",
+      "attendance": "present",
+      "score": 60,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "按时完成作业，字迹工整。"
+    },
+    {
+      "id": "29",
+      "name": "同学29",
+      "row": 5,
+      "col": 1,
+      "gender": "M",
+      "attendance": "present",
+      "score": 59,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "30",
+      "name": "同学30",
+      "row": 5,
+      "col": 2,
+      "gender": "M",
+      "attendance": "present",
+      "score": 68,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "31",
+      "name": "同学31",
+      "row": 5,
+      "col": 3,
+      "gender": "F",
+      "attendance": "present",
+      "score": 58,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "32",
+      "name": "同学32",
+      "row": 5,
+      "col": 4,
+      "gender": "M",
+      "attendance": "present",
+      "score": 92,
+      "tags": [
+        "成绩优异",
+        "需多鼓励"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "33",
+      "name": "同学33",
+      "row": 5,
+      "col": 5,
+      "gender": "M",
+      "attendance": "late",
+      "score": 99,
+      "tags": [
+        "成绩优异",
+        "积极发言"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "34",
+      "name": "同学34",
+      "row": 5,
+      "col": 6,
+      "gender": "F",
+      "attendance": "present",
+      "score": 87,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "35",
+      "name": "同学35",
+      "row": 5,
+      "col": 7,
+      "gender": "M",
+      "attendance": "present",
+      "score": 78,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "36",
+      "name": "同学36",
+      "row": 6,
+      "col": 1,
+      "gender": "F",
+      "attendance": "present",
+      "score": 87,
+      "tags": [
+        "乐于助人"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "37",
+      "name": "同学37",
+      "row": 6,
+      "col": 2,
+      "gender": "F",
+      "attendance": "present",
+      "score": 97,
+      "tags": [
+        "成绩优异"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "38",
+      "name": "同学38",
+      "row": 6,
+      "col": 3,
+      "gender": "M",
+      "attendance": "absent",
+      "score": 59,
+      "tags": [
+        "积极发言"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "39",
+      "name": "同学39",
+      "row": 6,
+      "col": 4,
+      "gender": "M",
+      "attendance": "present",
+      "score": 58,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "40",
+      "name": "同学40",
+      "row": 6,
+      "col": 5,
+      "gender": "F",
+      "attendance": "present",
+      "score": 90,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "41",
+      "name": "同学41",
+      "row": 6,
+      "col": 6,
+      "gender": "F",
+      "attendance": "present",
+      "score": 66,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "近期进步明显，继续保持。"
+    },
+    {
+      "id": "42",
+      "name": "同学42",
+      "row": 6,
+      "col": 7,
+      "gender": "M",
+      "attendance": "present",
+      "score": 72,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "近期进步明显，继续保持。"
+    },
+    {
+      "id": "43",
+      "name": "同学43",
+      "row": 7,
+      "col": 1,
+      "gender": "F",
+      "attendance": "present",
+      "score": 82,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "按时完成作业，字迹工整。"
+    },
+    {
+      "id": "44",
+      "name": "同学44",
+      "row": 7,
+      "col": 2,
+      "gender": "M",
+      "attendance": "present",
+      "score": 92,
+      "tags": [
+        "成绩优异"
+      ],
+      "note": "理科思维强，注意细心。"
+    },
+    {
+      "id": "45",
+      "name": "同学45",
+      "row": 7,
+      "col": 3,
+      "gender": "M",
+      "attendance": "present",
+      "score": 75,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "46",
+      "name": "同学46",
+      "row": 7,
+      "col": 4,
+      "gender": "F",
+      "attendance": "present",
+      "score": 83,
+      "tags": [
+        "积极发言"
+      ],
+      "note": "课堂专注，作业完成质量高。"
+    },
+    {
+      "id": "47",
+      "name": "同学47",
+      "row": 7,
+      "col": 5,
+      "gender": "M",
+      "attendance": "present",
+      "score": 97,
+      "tags": [
+        "成绩优异",
+        "积极发言",
+        "乐于助人"
+      ],
+      "note": "性格开朗，小组讨论积极。"
+    },
+    {
+      "id": "48",
+      "name": "同学48",
+      "row": 7,
+      "col": 6,
+      "gender": "M",
+      "attendance": "present",
+      "score": 59,
+      "tags": [
+        "踏实认真"
+      ],
+      "note": "基础扎实，可尝试拓展题。"
+    },
+    {
+      "id": "49",
+      "name": "同学49",
+      "row": 7,
+      "col": 7,
+      "gender": "F",
+      "attendance": "present",
+      "score": 97,
+      "tags": [
+        "成绩优异"
+      ],
+      "note": "近期进步明显，继续保持。"
+    }
+  ],
+  "teacher": {
+    "name": "示例老师",
+    "title": "班主任 · 信息科技"
+  }
+}
